@@ -16,7 +16,11 @@ class Kacmander < Formula
 
   def install
     system "./autogen.sh"
+    # keep config, data and helpers out of the paths that the midnight-commander formula uses
     system "./configure", "--prefix=#{prefix}",
+                          "--sysconfdir=#{etc}/kacmander",
+                          "--datadir=#{share}/kacmander-data",
+                          "--libexecdir=#{libexec}/kacmander",
                           "--program-transform-name=s/^mc/kacmander/",
                           "--with-screen=ncurses",
                           "--disable-nls"
