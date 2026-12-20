@@ -1,8 +1,8 @@
 class Kacmander < Formula
   desc "Text-mode dual-panel file manager (fork of GNU Midnight Commander)"
   homepage "https://github.com/matusfm/kacmander"
-  url "https://github.com/matusfm/kacmander/archive/refs/tags/v4.8.33-2.tar.gz"
-  sha256 "8ccbffd52f5ce665c7c6b33fb64cc709171cfc61a053e76f399bdf6c611ad501"
+  url "https://github.com/matusfm/kacmander/archive/refs/tags/v4.8.33-3.tar.gz"
+  sha256 "0d602be9211d9ab6c0871d600da428b5025ae8634a45758f3729ff01a986d72e"
   license "GPL-3.0-or-later"
 
   depends_on "autoconf" => :build
